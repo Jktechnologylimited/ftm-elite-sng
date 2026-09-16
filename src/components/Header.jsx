@@ -34,7 +34,7 @@ export default function Header() {
               FTM <span className="text-gold-light">ELITE</span> SERVICES
             </span>
             <span className="block text-[9px] tracking-[0.2em] text-cream/60 uppercase">
-              Property &amp; Hospitality Management
+              Asset Development &amp; Management
             </span>
           </span>
         </Link>

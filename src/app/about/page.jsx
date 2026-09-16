@@ -2,96 +2,94 @@ import Image from "next/image";
 import ContactCTA from "@/components/ContactCTA";
 import FounderPlaceholder from "@/components/FounderPlaceholder";
 import {
-  FaDraftingCompass,
-  FaConciergeBell,
   FaChartLine,
   FaBuilding,
-  FaHome,
+  FaBalanceScale,
   FaClipboardList,
   FaChartPie,
-  FaUserTie,
-  FaStar,
+  FaCogs,
+  FaSearchDollar,
+  FaLink,
   FaHandshake,
 } from "react-icons/fa";
-import { MdChair } from "react-icons/md";
 
 export const metadata = {
   title: "About | FTM Elite Services",
   description:
-    "FTM Elite Services transforms residential real estate into high-performing hospitality assets through strategic development, professional operations, and long-term asset management.",
+    "FTM Elite Services identifies, develops, manages and optimises assets with a focus on performance, efficiency and long-term value.",
 };
 
 const APPROACH = [
   {
-    icon: FaDraftingCompass,
-    title: "Engineering Precision",
-    desc: "We approach every project with careful planning, technical discipline, and structured execution.",
+    icon: FaBalanceScale,
+    title: "Analytical Thinking",
+    desc: "We approach opportunities with structured analysis and careful planning, considering the factors that influence feasibility, cost, risk, performance and potential returns.",
   },
   {
-    icon: FaConciergeBell,
-    title: "Hospitality Excellence",
-    desc: "Every decision is made with the guest experience in mind — from layout and lighting to operations and service.",
+    icon: FaBuilding,
+    title: "Development & Execution",
+    desc: "We turn viable opportunities into operational assets through practical project coordination, disciplined execution and attention to the decisions that influence long-term performance.",
   },
   {
     icon: FaChartLine,
     title: "Commercial Performance",
-    desc: "We create spaces that are not only beautiful but designed to maximise occupancy, protect asset value, and generate sustainable returns.",
+    desc: "We look beyond the physical asset to understand how capital, operations, utilisation, revenue and costs come together to create sustainable value.",
   },
 ];
 
 const WHAT_WE_DO = [
   {
+    icon: FaSearchDollar,
+    title: "Investment & Opportunity Assessment",
+    desc: "We assess opportunities by considering market conditions, development requirements, operating models, costs, risks and potential returns to understand their commercial viability.",
+  },
+  {
     icon: FaBuilding,
-    title: "Hospitality Asset Development",
-    desc: "We transform residential properties into high-performing hospitality assets.",
-  },
-  {
-    icon: FaHome,
-    title: "Property Management",
-    desc: "We protect your investment and ensure your property performs over time.",
-  },
-  {
-    icon: FaConciergeBell,
-    title: "Hospitality Operations",
-    desc: "We handle day-to-day operations to deliver exceptional guest experiences.",
-  },
-  {
-    icon: MdChair,
-    title: "Residential Setup & Space Planning",
-    desc: "We design and furnish spaces that are functional, beautiful, and commercially viable.",
+    title: "Asset Development",
+    desc: "We take opportunities from planning through development, setup and readiness for operation, guided by the asset's intended use, investment objectives and performance potential.",
   },
   {
     icon: FaClipboardList,
-    title: "Project Coordination",
-    desc: "We manage every detail from planning to completion with precision.",
+    title: "Project Management & Coordination",
+    desc: "We coordinate the different stages of development and execution, ensuring that planning, design, procurement and implementation remain aligned with the asset's objectives.",
   },
   {
     icon: FaChartPie,
+    title: "Asset Management",
+    desc: "We oversee the ongoing performance of income-generating assets, with attention to revenue, operating costs, utilisation, cash flow, efficiency and long-term value.",
+  },
+  {
+    icon: FaCogs,
+    title: "Operations",
+    desc: "We manage the operational side of assets to ensure that day-to-day execution supports financial performance, efficiency and the intended customer or user experience.",
+  },
+  {
+    icon: FaChartLine,
     title: "Asset Optimisation",
-    desc: "We continuously analyse performance and implement strategies for growth.",
+    desc: "We continuously identify opportunities to improve asset performance through pricing, positioning, utilisation, cost management, operational efficiency and strategic decision-making.",
   },
 ];
 
 const WHY_US = [
   {
-    icon: FaUserTie,
-    title: "We Think Like Owners",
-    desc: "Every recommendation is made with long-term asset value and profitability in mind.",
+    icon: FaSearchDollar,
+    title: "We Think Beyond the Physical Asset",
+    desc: "We look at an asset not simply for what it is today, but for its potential, its economics and the opportunities to improve its performance over time.",
   },
   {
     icon: FaBuilding,
-    title: "We Build Before We Manage",
-    desc: "Our experience in development allows us to understand the details that influence operational performance.",
+    title: "We Think Like Owners",
+    desc: "We consider the financial and operational implications of decisions, with attention to capital efficiency, performance and long-term value.",
   },
   {
-    icon: FaStar,
-    title: "Hospitality Comes First",
-    desc: "Beautiful spaces matter, but seamless guest experiences are what create repeat business and strong reviews.",
+    icon: FaLink,
+    title: "We Connect Development With Performance",
+    desc: "We understand that decisions made during planning, development and setup can have a direct impact on how an asset performs once operational.",
   },
   {
     icon: FaHandshake,
     title: "We Stay Involved",
-    desc: "From planning and setup to day-to-day operations, we remain actively involved throughout the lifecycle of every property.",
+    desc: "From opportunity assessment and development through to operations and optimisation, we remain involved in the stages that influence the performance and value of an asset.",
   },
 ];
 
@@ -113,12 +111,17 @@ export default function AboutPage() {
         <div className="relative mx-auto max-w-7xl px-6 md:px-10 pb-14 w-full text-cream">
           <p className="text-xs tracking-[0.2em] text-gold-light mb-3">ABOUT US</p>
           <h1 className="font-display text-4xl md:text-5xl leading-[1.1] max-w-2xl">
-            Building Hospitality Assets. Creating Long-Term Value.
+            Turning Investment Opportunities into High-Performing Assets
           </h1>
           <p className="text-sm text-cream/85 leading-relaxed max-w-md mt-4">
-            We transform residential real estate into high-performing
-            hospitality assets through development, operations, and
-            long-term asset management.
+            We identify, develop, manage and optimise assets with a focus on
+            performance, efficiency and long-term value.
+          </p>
+          <p className="text-sm text-cream/85 leading-relaxed max-w-md mt-3">
+            From evaluating opportunities and assessing their commercial
+            potential to coordinating development, managing operations and
+            improving asset performance, we take an owner&apos;s approach
+            throughout the asset lifecycle.
           </p>
           <div className="w-16 h-px bg-gold my-6" />
         </div>
@@ -129,25 +132,47 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-6 md:px-10 py-16 grid md:grid-cols-2 gap-12">
           <div>
             <p className="text-xs tracking-[0.2em] text-gold mb-3">WHO WE ARE</p>
+            <h2 className="font-display text-2xl md:text-3xl leading-tight mb-4">
+              An Owner&apos;s Approach to Investment, Development and Asset
+              Performance
+            </h2>
             <div className="text-sm text-stone leading-relaxed space-y-4">
               <p>
-                FTM Elite Services is a hospitality asset management and
-                development company dedicated to transforming residential
-                properties into professionally managed hospitality assets
-                that deliver exceptional guest experiences and strong
-                investment returns.
+                FTM Elite Services approaches assets from an investment and
+                performance perspective — understanding not only what an
+                asset is, but what it can become, what it requires to
+                perform, and how it can create value over time.
               </p>
               <p>
                 Our approach combines engineering discipline, business
-                strategy, and practical hospitality experience. From project
-                development to daily operations and long-term asset
-                management, we oversee the entire lifecycle of every property
-                with one goal in mind — to maximise value for our clients
-                while maintaining the highest standards of hospitality.
+                thinking and practical experience in investment assessment,
+                asset development, project execution and operations. We
+                evaluate opportunities based on their potential, consider
+                the costs, risks and requirements involved in development,
+                and remain focused on the commercial and operational
+                factors that determine performance.
               </p>
               <p>
-                Every space we create is thoughtfully designed, expertly
-                managed, and built to perform.
+                Our practical experience includes residential and
+                hospitality assets, where we have developed hands-on
+                expertise across property development, space planning,
+                project coordination, operations, financial performance,
+                revenue optimisation and asset management.
+              </p>
+              <p>
+                These experiences have given us a practical understanding
+                of how investment decisions, development choices and
+                operational execution come together to influence the
+                performance of an asset.
+              </p>
+              <p>
+                From initial assessment through development, operations and
+                optimisation, we remain involved in the decisions that
+                shape value.
+              </p>
+              <p className="font-display text-lg text-ink">
+                We see every asset as an opportunity to create, preserve and
+                grow value.
               </p>
             </div>
           </div>
@@ -180,26 +205,39 @@ export default function AboutPage() {
           <div>
             <p className="text-xs tracking-[0.2em] text-gold mb-3">MEET THE FOUNDER</p>
             <h2 className="font-display text-3xl md:text-4xl leading-tight mb-4">
-              Driving Vision. Delivering Excellence.
+              Driven by Analysis. Focused on Value. Built for Execution.
             </h2>
             <div className="text-sm text-stone leading-relaxed space-y-4 mb-6">
               <p>
-                FTM Elite Services was founded on a belief that residential
-                properties can achieve far more when they are approached as
-                hospitality assets rather than simply places to stay. Our
-                founder&apos;s background combines engineering, business, and
-                practical hospitality operations.
+                FTM Elite Services was founded by{" "}
+                <strong className="text-ink">Tosin Adebusola</strong>,
+                whose professional journey combines engineering, business,
+                investment, and practical experience in developing and
+                managing income-generating assets.
               </p>
               <p>
-                His experience spans residential development, project
-                execution, and hospitality management, shaped by
-                international exposure and a commitment to creating
-                high-performing hospitality assets.
+                His engineering background developed a strong foundation in
+                analytical thinking, problem-solving and structured
+                decision-making, while his business training strengthened
+                his understanding of finance, economics and commercial
+                strategy.
               </p>
               <p>
-                Today, he leads every project with a hands-on approach,
-                ensuring each property is thoughtfully developed,
-                professionally managed, and positioned for long-term success.
+                Over time, his work has evolved into the practical
+                evaluation and development of investment opportunities,
+                with experience spanning property acquisition assessment,
+                feasibility analysis, project coordination, asset setup,
+                financial performance monitoring, revenue optimisation and
+                ongoing asset management.
+              </p>
+              <p>
+                Today, he applies this combination of technical and
+                commercial thinking to identifying opportunities,
+                developing assets and improving their performance. His
+                approach is grounded in understanding the relationship
+                between capital, development, operations, risk and
+                returns — with a focus on making sound decisions and
+                creating long-term value.
               </p>
             </div>
             <p className="font-display text-xl mb-1">Tosin Adebusola</p>
@@ -213,10 +251,10 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-6 md:px-10 py-16">
           <p className="text-xs tracking-[0.2em] text-gold mb-3">WHAT WE DO</p>
           <h2 className="font-display text-3xl md:text-4xl mb-10">
-            End-to-end solutions for hospitality assets.
+            End-to-end solutions across the asset lifecycle.
           </h2>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-12">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12">
             {WHAT_WE_DO.map((item) => (
               <div key={item.title} className="text-center px-2">
                 <item.icon className="w-8 h-8 mx-auto mb-4 text-ink" />
@@ -228,11 +266,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Why clients choose us */}
+      {/* The FTM difference */}
       <section className="bg-forest text-cream">
         <div className="mx-auto max-w-7xl px-6 md:px-10 py-16">
           <p className="text-xs tracking-[0.2em] text-gold-light mb-3">THE FTM DIFFERENCE</p>
-          <h2 className="font-display text-3xl md:text-4xl mb-10">Why Clients Choose Us</h2>
+          <h2 className="font-display text-3xl md:text-4xl mb-10">
+            What Sets Us Apart
+          </h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
             {WHY_US.map((item) => (
@@ -246,7 +286,10 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <ContactCTA />
+      <ContactCTA
+        heading="Let's Unlock the Potential of Your Investment"
+        body="Whether you are evaluating an opportunity, developing a new asset or looking to improve the performance of an existing investment, we bring an owner's perspective to investment assessment, development, management and optimisation. Let's talk."
+      />
     </>
   );
 }

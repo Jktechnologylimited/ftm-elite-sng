@@ -16,7 +16,7 @@ export default function Footer() {
             className="w-16 h-auto invert"
           />
           <span className="block text-[10px] tracking-[0.2em] text-cream/60 uppercase mt-2">
-            Property &amp; Hospitality Management
+            Asset Development &amp; Management
           </span>
         </div>
 
@@ -52,7 +52,7 @@ export default function Footer() {
           <p className="text-xs text-cream/60">
             © {new Date().getFullYear()} FTM Elite Services. All rights reserved.
           </p>
-          
+         
         </div>
       </div>
     </footer>

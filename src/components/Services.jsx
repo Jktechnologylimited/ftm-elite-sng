@@ -7,7 +7,7 @@ const SERVICES = [
     ),
   },
   {
-    title: "Residential Setup",
+    title: "Residential Development & Setup",
     desc: "Creating functional, market-ready spaces designed to perform.",
     icon: (
       <>

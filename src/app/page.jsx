@@ -26,13 +26,13 @@ export default function Home() {
         <div className="relative mx-auto max-w-7xl px-6 md:px-10 w-full">
           <div className="max-w-xl text-cream">
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl leading-[1.1]">
-              Helping Property Owners Maximize the Value of Their Investments
+              Creating Value Through Investment, Development &amp; Asset Performance
             </h1>
             <div className="w-16 h-px bg-gold my-6" />
             <p className="text-sm text-cream/85 leading-relaxed">
-              Property Management • Hospitality Operations
+              Investment • Asset Development • Project Management
               <br />
-              Residential Setup • Asset Optimization
+              Asset Management • Operations • Optimisation
             </p>
             <a
               href={waLink("Hello FTM Elite Services, I'd like to book a consultation.")}
@@ -91,23 +91,24 @@ export default function Home() {
           <div className="bg-cream-dark p-10 md:p-14 flex flex-col justify-center">
             <p className="text-xs tracking-[0.2em] text-gold mb-3">ABOUT US</p>
             <h2 className="font-display text-3xl md:text-4xl leading-tight mb-4">
-              Property Management with an Owner&apos;s Mindset
+              Building and Managing Assets with an Owner&apos;s Mindset
             </h2>
             <p className="text-sm text-stone leading-relaxed mb-4">
-              Every successful hospitality asset begins with a clear vision,
-              thoughtful execution, and a commitment to delivering exceptional
-              guest experiences. FTM Elite Services was born from the belief
-              that residential properties can achieve far more when they are
-              approached as hospitality assets rather than simply places to
-              stay.
+              Every successful asset begins with a clear vision, thoughtful
+              execution and a clear understanding of what drives
+              performance.
+            </p>
+            <p className="text-sm text-stone leading-relaxed mb-4">
+              Our work combines investment evaluation, project development,
+              asset setup, operational management and performance
+              optimisation. We assess opportunities based on their
+              potential, develop them with purpose, and manage them with a
+              focus on income generation, efficiency and long-term value.
             </p>
             <p className="text-sm text-stone leading-relaxed mb-6">
-              We combine thoughtful planning, disciplined execution, and
-              exceptional hospitality to create spaces that perform for both
-              guests and owners — helping property owners and investors
-              maximise the value of their real estate through strategic
-              development, professional operations, and long-term asset
-              management.
+              While our experience is rooted in residential and hospitality
+              assets, our approach is centred on the broader principles of
+              investment, development and asset performance.
             </p>
             <Link
               href="/about"
