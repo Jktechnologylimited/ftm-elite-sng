@@ -52,7 +52,12 @@ export default function Footer() {
           <p className="text-xs text-cream/60">
             © {new Date().getFullYear()} FTM Elite Services. All rights reserved.
           </p>
-         
+          <p className="text-[11px] tracking-wide text-cream/40">
+            Powered by{" "}
+            <span className="font-display italic text-gold-light/80">
+              FTM Elite Services
+            </span>
+          </p>
         </div>
       </div>
     </footer>
