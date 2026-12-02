@@ -20,7 +20,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-forest/95 backdrop-blur border-b border-cream/10 text-cream">
       <div className="mx-auto max-w-7xl px-6 md:px-10 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
+        <Link href="/" className="relative flex items-center gap-3" onClick={() => setOpen(false)}>
           <Image
             src="/images/brand/logo.png"
             alt="FTM Elite Services"
@@ -29,6 +29,9 @@ export default function Header() {
             className="w-10 h-auto invert"
             priority
           />
+          <span aria-hidden="true" className="pointer-events-none absolute -left-2 top-1/2 -translate-y-7 text-base leading-none">
+            🎄
+          </span>
           <span className="leading-tight">
             <span className="block font-display text-xl tracking-wide">
               FTM <span className="text-gold-light">ELITE</span> SERVICES
