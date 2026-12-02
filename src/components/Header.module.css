@@ -1,0 +1,44 @@
+.christmasTree {
+  position: absolute;
+  top: calc(50% - 24px);
+  left: -17px;
+  width: 22px;
+  height: 32px;
+  pointer-events: none;
+}
+
+.christmasTree::before,
+.christmasTree::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+}
+
+.christmasTree::before {
+  top: 0;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  background: var(--gold-light);
+  clip-path: polygon(50% 0, 65% 34%, 100% 38%, 74% 62%, 81% 100%, 50% 80%, 19% 100%, 26% 62%, 0 38%, 35% 34%);
+}
+
+.christmasTree::after {
+  bottom: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 0 0 1px 1px;
+  background: var(--gold);
+}
+
+.branches {
+  position: absolute;
+  inset: 7px 0 4px;
+  background:
+    radial-gradient(circle at 54% 34%, var(--cream) 0.8px, transparent 1.4px),
+    radial-gradient(circle at 37% 59%, var(--gold-light) 1px, transparent 1.6px),
+    radial-gradient(circle at 64% 76%, var(--gold-light) 1px, transparent 1.6px),
+    linear-gradient(105deg, #8cb79a, #4d8262);
+  clip-path: polygon(50% 0, 77% 39%, 64% 39%, 88% 67%, 72% 67%, 100% 100%, 0 100%, 28% 67%, 12% 67%, 36% 39%, 23% 39%);
+}

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { HiMenu, HiX } from "react-icons/hi";
 import { waLink } from "@/lib/whatsapp";
+import styles from "./Header.module.css";
 
 const NAV = [
   { href: "/", label: "Home" },
@@ -29,8 +30,8 @@ export default function Header() {
             className="w-10 h-auto invert"
             priority
           />
-          <span aria-hidden="true" className="pointer-events-none absolute -left-2 top-1/2 -translate-y-7 text-base leading-none">
-            🎄
+          <span aria-hidden="true" className={styles.christmasTree}>
+            <span className={styles.branches} />
           </span>
           <span className="leading-tight">
             <span className="block font-display text-xl tracking-wide">
